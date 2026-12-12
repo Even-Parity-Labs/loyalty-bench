@@ -1,0 +1,3 @@
+# Store every file byte for byte. File hashes are quoted in the paper, so line-ending
+# conversion on checkout would break them.
+* -text

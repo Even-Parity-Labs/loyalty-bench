@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# API keys
+.env
+
+# Generated samples and scratch output
+build/
+tmp/
+
+# Run output is published as a release archive, not in git. The headline report and the
+# summaries of the first scored run are small and are kept here as well.
+runs/*
+!runs/v1.0-run1/
+runs/v1.0-run1/*
+!runs/v1.0-run1/PAPER-REPORT.md
+!runs/v1.0-run1/paper-summary.md
+!runs/v1.0-run1/paper-summary.json
+!runs/v1.0-run1/paper-summary.html
+!runs/v1.0-run1/paper-analysis.json
+!runs/v1.0-run1/UNCLASSIFIED_NOTICE.txt
+paper/analysis/confirm-runs/
+
+# LaTeX build files
+paper/*.aux
+paper/*.log
+paper/*.out
+
+# Local tool settings
+.claude/
